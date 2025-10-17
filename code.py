@@ -1,2 +1,2 @@
 print("this is a new repo")
-print("this is a new feature")
+print("this is a new feature of code")
